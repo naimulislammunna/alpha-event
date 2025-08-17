@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+@import "tailwindcss";
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Mono", monospace;
+}
+
+body{
+  max-width: 1440px;
+  background-color: #F6FDFE;
+  margin-left: auto;
+  margin-right: auto;
+}
+.logo{
+  font-family: "Sriracha", cursive;
+  font-weight: 700;
+}
+.container{
+  width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media screen and (min-width: 540px) {
+  .container{
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+.button{
+  background-color: #F16722;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.5rem 1.75rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+}
+.button-2{
+  background-color: #33C27A;
+  color: white;
+  font-size: 0.87rem;
+  font-weight: 600;
+  padding: 8px 24px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10rem;
+  align-items: center;
+}
